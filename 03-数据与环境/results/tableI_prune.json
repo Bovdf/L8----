@@ -1,0 +1,32 @@
+{
+  "nprobe": 32,
+  "queries": 1000,
+  "radius_max": {
+    "p50": 6.814,
+    "max": 7.298
+  },
+  "radius_p99": {
+    "p50": 6.523,
+    "max": 7.203
+  },
+  "centroid_dist_sqrt": {
+    "p50": 1.369,
+    "p05": 1.084
+  },
+  "results": [
+    {
+      "bound": "max radius (exact, as implemented)",
+      "lists_pruned_per_query": 0.0,
+      "prune_rate_lists": 0.0,
+      "rows_scanned_frac": 1.0,
+      "rows_saved_frac": 0.0
+    },
+    {
+      "bound": "p99 radius (core radius, 1% tail scanned anyway)",
+      "lists_pruned_per_query": 0.0,
+      "prune_rate_lists": 0.0,
+      "rows_scanned_frac": 1.0,
+      "rows_saved_frac": 0.0
+    }
+  ]
+}

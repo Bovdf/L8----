@@ -1,0 +1,7 @@
+variant,repetition,p50_ms,p99_ms,qps
+V4_c_simd_batch4,1,6.126,7.079,160.046
+V7_ivf_p32_reordered,1,1.015,1.514,1003.19
+V4_c_simd_batch4,2,6.0185,8.1973,160.693
+V7_ivf_p32_reordered,2,0.994,1.203,1050.183
+V4_c_simd_batch4,3,6.0122,6.729,166.112
+V7_ivf_p32_reordered,3,0.971,1.246,1056.803

@@ -1,0 +1,8 @@
+library,index,threads,total_ms,lat_per_query_ms,qps,recall10,build_s
+faiss,IndexFlatL2(exact),1,535.64,0.5356,1866.9,1.0,
+faiss,IndexFlatL2(exact),4,275.14,0.2751,3634.5,1.0,
+faiss,IndexFlatL2(exact),10,224.71,0.2247,4450.2,1.0,
+faiss,"IndexIVFFlat(nlist=1024, nprobe=32)",1,797.25,0.7972,1254.3,0.9482,1.59
+faiss,"IndexIVFFlat(nlist=1024, nprobe=32)",4,618.93,0.6189,1615.7,0.9482,2.32
+faiss,"IndexHNSWFlat(M=32, efSearch=64)",1,128.96,0.129,7754.0,0.8548,82.34
+faiss,"IndexHNSWFlat(M=32, efSearch=128)",1,209.75,0.2097,4767.7,0.9252,277.35

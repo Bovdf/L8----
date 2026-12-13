@@ -1,0 +1,4 @@
+variant,p50_ms,rounds_ms,spread_pct
+scalar_Ofast_autovec,7.037,6.87/7.04/7.27,5.7
+hand_written_NEON,7.255,6.92/7.25/7.30,5.3
+recall@10_of_Ofast_build_vs_GT,1.0,,

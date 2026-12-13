@@ -1,0 +1,23 @@
+{
+  "m": 32,
+  "ksub": 256,
+  "ds": 4,
+  "n": 1000000,
+  "d": 128,
+  "quantiser": "residual (x - centroid of its inverted list)",
+  "code_bytes_per_row": 32,
+  "row_bytes": 36,
+  "index_mb": 34.3,
+  "codebook_kb": 128.0,
+  "compression_vs_float32": 14.2,
+  "train_rows": 100000,
+  "iters": 15,
+  "seed": 42,
+  "inertia_mean": 0.0117753,
+  "residual_rel_err_mean": 0.3416,
+  "residual_rel_err_p95": 0.3843,
+  "abs_dist_err_mean": 2.1645,
+  "gt_dist_median": 0.969,
+  "encode_time_s": 4.8,
+  "build_time_s": 21.4
+}

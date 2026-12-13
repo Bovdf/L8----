@@ -1,0 +1,22 @@
+{
+  "nlists": 1024,
+  "n": 1000000,
+  "d": 128,
+  "kmeans_sample": 200000,
+  "kmeans_iters": 25,
+  "seed": 7,
+  "build_time_s": {
+    "train": 6.728,
+    "assign": 0.799,
+    "reorder": 0.292,
+    "total": 7.82
+  },
+  "list_sizes": {
+    "min": 1,
+    "max": 5929,
+    "mean": 976.5625,
+    "p50": 415.0,
+    "p99": 5146.799999999999
+  },
+  "fraction_of_base_scanned_at_nprobe_16": 0.09034
+}

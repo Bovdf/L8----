@@ -1,0 +1,9 @@
+threads,variant,qps,p50_ms,p99_ms,bw_gbs
+1,SQ8 fixed nprobe=32,3412.9,0.301,0.352,50.6
+1,SQ8 + adaptive budget,4896.0,0.167,0.555,47.5
+2,SQ8 fixed nprobe=32,5913.8,0.347,0.399,87.7
+2,SQ8 + adaptive budget,8196.5,0.196,0.653,79.5
+4,SQ8 fixed nprobe=32,6695.8,0.612,0.706,99.2
+4,SQ8 + adaptive budget,9570.9,0.334,1.164,92.8
+10,SQ8 fixed nprobe=32,9499.4,0.696,3.075,140.8
+10,SQ8 + adaptive budget,12989.5,0.414,3.016,126.0

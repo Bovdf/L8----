@@ -1,0 +1,68 @@
+{
+  "z3": {
+    "A1_simd_tail_no_overlap": {
+      "result": "unsat",
+      "proved": true,
+      "meaning": "SIMD blocks are nested: 0 <= i16 <= i4 <= d, so the three ranges [0,i16) [i16,i4) [i4,d) partition [0,d) with no overlap"
+    },
+    "A2_simd_tail_no_gap": {
+      "result": "unsat",
+      "proved": true,
+      "meaning": "the vector loops stop only when fewer than one block remains, so the scalar remainder is < 4 elements: every dimension is touched once"
+    },
+    "A3_simd_step_aligned": {
+      "result": "unsat",
+      "proved": true,
+      "meaning": "block starts are aligned to the vector width, so vld1q_f32 never reads a partial vector inside the loop body"
+    },
+    "A4_batch_step_progress": {
+      "result": "unsat",
+      "proved": true,
+      "meaning": "while queries remain, each iteration advances q by at least 1 -> termination"
+    },
+    "A5_batch_step_no_overshoot": {
+      "result": "unsat",
+      "proved": true,
+      "meaning": "q never jumps past q1, so no query is skipped and none is processed twice"
+    }
+  },
+  "exhaustive": {
+    "simd_tail_d_1..4096": true,
+    "batch_q0_q1_qb_grid": true
+  },
+  "equivalence": {
+    "c_scalar": {
+      "recall10_vs_float64_ref": 1.0,
+      "nq": 50,
+      "k": 10
+    },
+    "c_simd": {
+      "recall10_vs_float64_ref": 1.0,
+      "nq": 50,
+      "k": 10
+    },
+    "c_batch2": {
+      "recall10_vs_float64_ref": 1.0,
+      "nq": 50,
+      "k": 10
+    },
+    "c_batch4": {
+      "recall10_vs_float64_ref": 1.0,
+      "nq": 50,
+      "k": 10
+    },
+    "ivf_p32_reordered": {
+      "recall10_vs_float64_ref": 0.964,
+      "nq": 50,
+      "k": 10
+    },
+    "ivf_p32_gather": {
+      "recall10_vs_float64_ref": 0.964,
+      "nq": 50,
+      "k": 10
+    }
+  },
+  "invariants": {
+    "ids_unique_per_query": true
+  }
+}

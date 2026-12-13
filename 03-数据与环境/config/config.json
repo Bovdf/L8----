@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "n": 1000000,
+    "d": 128,
+    "nq": 1000,
+    "k": 10,
+    "clusters": 2000,
+    "zipf_alpha": 0.8,
+    "cluster_sigma": 0.06,
+    "outlier_ratio": 0.05,
+    "query_sigma_mult": 1.30,
+    "seed": 20261214
+  },
+  "ivf": {
+    "nlists": 1024,
+    "kmeans_sample": 200000,
+    "kmeans_iters": 25,
+    "seed": 7
+  },
+  "bench": {
+    "reps": 3,
+    "threads_sweep": [1, 2, 4, 6, 8, 10],
+    "nprobe_sweep": [1, 2, 4, 8, 12, 16, 24, 32, 48, 64],
+    "batch_sweep": [1, 2, 4]
+  }
+}

@@ -1,0 +1,10 @@
+# mac 系统垃圾文件
+.DS_Store
+
+# 后续运行产生的大数据、索引、构建产物
+data/**
+*.bin
+*.raw
+*.index
+build/
+*.log
